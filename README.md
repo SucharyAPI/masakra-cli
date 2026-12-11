@@ -14,6 +14,12 @@ Zainstaluj `masakra` jedną komendą. Skrypt automatycznie rozpozna Twój system
 curl -sSL https://raw.githubusercontent.com/SucharyAPI/masakra-cli/main/install.sh | sh
 ```
 
+### Homebrew
+
+```bash
+brew install sucharyapi/tap/masakra
+```
+
 ### Windows (PowerShell)
 
 ```powershell
